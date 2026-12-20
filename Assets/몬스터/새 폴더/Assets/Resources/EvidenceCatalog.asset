@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e5a31125ce210d4e8bb725eb477f4d4, type: 3}
+  m_Name: EvidenceCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::EvidenceCatalog
+  evidences:
+  - evidenceName: "\uB3C4\uB9AC\uC758 \uC99D\uC5B8"
+    location: "\uC655\uAD81 \uC55E \uACC4\uB2E8"
+    description: "\uC655\uAD81 \uB4A4\uD3B8\uC5D0\uC11C \uBE60\uC838\uB098\uAC04 \uC218\uC0C1\uD55C \uC778\uBB3C\uC758 \uC874\uC7AC\uB97C \uD655\uC778\uD55C\uB2E4."
+    image: {fileID: 0}
+    isRequired: 1
+  - evidenceName: "\uACE0\uBE14\uB9B0 \uBC1C\uC790\uAD6D"
+    location: "\uC655\uAD81 \uC785\uAD6C"
+    description: "\uBC1C\uC790\uAD6D\uB9CC\uC73C\uB85C \uB8E8\uD06C\uB97C \uBC94\uC778\uC774\uB77C\uACE0 \uB2E8\uC815\uD560 \uC218 \uC5C6\uC74C\uC744 \uBCF4\uC5EC\uC900\uB2E4."
+    image: {fileID: 0}
+    isRequired: 1
+  - evidenceName: "\uCC22\uC5B4\uC9C4 \uC7A5\uAC11"
+    location: "\uC655\uAD81 \uBCF5\uB3C4"
+    description: "\uB204\uAD70\uAC00 \uACE0\uBE14\uB9B0\uC758 \uD754\uC801\uC744 \uC77C\uBD80\uB7EC \uB0A8\uACBC\uC744 \uAC00\uB2A5\uC131\uC744 \uC81C\uAE30\uD55C\uB2E4."
+    image: {fileID: 0}
+    isRequired: 1
+  - evidenceName: "\uC655\uAD81 \uCD9C\uC785 \uAE30\uB85D"
+    location: "\uACBD\uBE44\uC2E4"
+    description: "\uC0AC\uAC74 \uB2F9\uC77C \uCD9C\uC785 \uAE30\uB85D\uC744 \uD1B5\uD574 \uC99D\uC5B8\uC758 \uC2E0\uBE59\uC131\uC744 \uD655\uC778\uD55C\uB2E4."
+    image: {fileID: 0}
+    isRequired: 1
+  - evidenceName: "\uB8E8\uCE74\uC2A4\uC758 \uC99D\uC5B8"
+    location: "\uC5F0\uBB34\uC7A5"
+    description: "\uBAA9\uACA9\uC790\uAC00 \uB8E8\uD06C\uB97C \uC815\uD655\uD788 \uD655\uC778\uD558\uC9C0 \uBABB\uD588\uB2E4\uB294 \uC810\uC744 \uBC1D\uD78C\uB2E4."
+    image: {fileID: 0}
+    isRequired: 1
+  - evidenceName: "\uBA54\uB9B4\uC758 \uC99D\uC5B8"
+    location: "\uC655\uAD6D \uB0B4\uBD80"
+    description: "\uC9D1\uBB34\uC2E4 \uBC29\uD5A5\uC73C\uB85C \uD5A5\uD55C \uC218\uC0C1\uD55C \uC778\uBB3C\uC758 \uD589\uC801\uC744 \uCD94\uC801\uD55C\uB2E4."
+    image: {fileID: 0}
+    isRequired: 0
+  - evidenceName: "\uC655\uC2E4 \uBB38\uC11C"
+    location: "\uC544\uB974\uB374\uC758 \uC9D1\uBB34\uC2E4"
+    description: "\uC544\uB974\uB374\uC774 \uC0AC\uAC74\uC744 \uC77C\uC73C\uD0AC \uB3D9\uAE30\uAC00 \uC788\uC5C8\uC74C\uC744 \uBCF4\uC5EC\uC900\uB2E4."
+    image: {fileID: 0}
+    isRequired: 0
+  - evidenceName: "\uC218\uC0C1\uD55C \uC5F4\uC1E0"
+    location: "\uCC3D\uACE0"
+    description: "\uC778\uC7A5 \uBCF4\uAD00\uC2E4\uB85C \uC774\uC5B4\uC9C0\uB294 \uBCC4\uB3C4 \uC811\uADFC \uACBD\uB85C\uB97C \uD655\uC778\uD55C\uB2E4."
+    image: {fileID: 0}
+    isRequired: 0

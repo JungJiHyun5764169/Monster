@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: "Assets/\uBAAC\uC2A4\uD130/\uC0C8 \uD3F4\uB354/Assets/MOSTER/Assets/Scenes/Start_Scene.unity"
+    guid: 2c5768ebc93db864f8424296759bfccb
+  - enabled: 1
+    path: "Assets/\uBAAC\uC2A4\uD130/\uC0C8 \uD3F4\uB354/Assets/MOSTER/Assets/Scenes/Trial_Scene.unity"
+    guid: 2c821c10929d65c4cb2563ac8f8e232f
+  - enabled: 1
+    path: "Assets/\uBAAC\uC2A4\uD130/\uC0C8 \uD3F4\uB354/Assets/MOSTER/Assets/Scenes/KingdomOut_Scene.unity"
+    guid: 981e301654fcbfb4c958d45753bbdd17
+  - enabled: 1
+    path: "Assets/\uBAAC\uC2A4\uD130/\uC0C8 \uD3F4\uB354/Assets/MOSTER/Assets/Scenes/Kingdom_Scene.unity"
+    guid: de035860138ffba4aacdf1b62acd803b
+  - enabled: 1
+    path: "Assets/\uBAAC\uC2A4\uD130/\uC0C8 \uD3F4\uB354/Assets/MOSTER/Assets/Scenes/Intro_Scene.unity"
+    guid: 05ae76d722a5b2340a59be76fd9ff031
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
