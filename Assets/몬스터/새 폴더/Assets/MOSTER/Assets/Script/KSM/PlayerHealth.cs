@@ -41,7 +41,7 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    void Update()
+    /*void Update() // 테스트용
     {
         if (!enableDebugKeys ||
             Keyboard.current == null ||
@@ -61,7 +61,7 @@ public class PlayerHealth : MonoBehaviour
         {
             Heal(10);
         }
-    }
+    }*/
 
     // 체력 감소
     public void TakeDamage(float damage)
